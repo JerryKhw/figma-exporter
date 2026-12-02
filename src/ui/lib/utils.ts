@@ -69,7 +69,7 @@ const u8ToWebPBlob = async (
     quality: number = 100
 ): Promise<Blob> => {
     return await arrayBufferToWebP(u8ToArrayBuffer(u8), {
-        quality,
+        quality: quality / 100,
     });
 };
 
